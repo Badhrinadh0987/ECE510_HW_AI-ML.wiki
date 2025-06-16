@@ -41,12 +41,5 @@ Kudithipudi, D., Schuman, C., Vineyard, C.M. et al.
 
 ---
 
-## How to Contribute
-
-Share your ideas and code on the `#weekly-challenges` Slack channel.  
-Document your work and make it available in your GitHub portfolio.
-
----
-
 ## License  
 This work is a part of Portland State University ECE coursework and is intended for academic and learning purposes only.
